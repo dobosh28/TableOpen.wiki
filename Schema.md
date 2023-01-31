@@ -31,7 +31,7 @@
 | `created_at` | datetime | not null 
 | `updated_at` | datetime | not null
 
-* `owner_id` references `users`
+* `user_id` references `users`
 * `restaurant_id` references `restaurants`
 
 ## `restaurants`
