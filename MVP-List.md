@@ -2,7 +2,7 @@
 
 TableOpen is the ultimate restaurant reservation website that allows users to search for restaurants, book reservations, write reviews, and save favorites. 
 
-### 1. Hosting on Render (1 day)
+### 1. Hosting on Render (0.5 days)
 
 ### 2. New account creation, sign up, and guest/demo sign in (2 days)
 * Users can create an account, sign in, sign out
@@ -10,8 +10,8 @@ TableOpen is the ultimate restaurant reservation website that allows users to se
 * Certain features (writing/posting reviews, adding restaurants to the favorites list) will not be available unless signed in
 
 ### 3. Searching restaurants (2 days)
-* Users can search for restaurants based on their preferences.
-* Users can view restaurants in their search.
+* Users can search & filter for restaurants based on their preferences (location, cuisine, name)
+* Users can view restaurants in their search
 
 ### 4. Scrolling through restaurants (2 days)
 * Users can browse and scroll through the restaurants on the home page, where the restaurant's photo, name, location, and ratings will be displayed
@@ -23,12 +23,12 @@ TableOpen is the ultimate restaurant reservation website that allows users to se
 * After confirming the reservation, users will be redirected to the confirmation page
 * Signed-in users will have their first and last names prefilled on the reservation form
 
-### 6. Writing reviews - CRUD (3 days)
+### 6. Writing reviews - CRUD (2 days)
 * Signed-in users can click on their profile, where they can see their dining history, and from there click on a restaurant and write a review
 * Upon clicking users will be redirected to the review form, where they can write their review and submit it
 * Upon submitting users will be redirected to the restaurant's page where they can see/edit their review
 
-### 7. Production README (1 day) 
+### 7. Production README (0.5 days) 
 
 # Bonus
 ### Saving favorites (2 days)
