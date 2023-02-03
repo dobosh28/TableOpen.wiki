@@ -1,6 +1,8 @@
 # MVP List 
 
-### 1. Hosting On onRender (1 day)
+Discover the ease of making restaurant reservations at your favorite dining destinations with TableOpen, the ultimate restaurant reservation website.
+
+### 1. Hosting on Render (1 day)
 
 ### 2. New account creation, sign up, and guest/demo sign in (2 days)
 * Users can create an account, sign in, sign out
