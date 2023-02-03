@@ -5,7 +5,7 @@
       1: {
         id: 1,
         firstName: "John",
-        lastName: "Smith,
+        lastName: "Smith",
         email: "johnsmith@gmail.com",
         reservations: [7],
         reviews: [2],
