@@ -1,6 +1,6 @@
 # MVP List 
 
-Discover the ease of making restaurant reservations at your favorite dining destinations with TableOpen, the ultimate restaurant reservation website.
+TableOpen is the ultimate restaurant reservation website that allows users to search for restaurants, book reservations, write reviews, and save favorites. 
 
 ### 1. Hosting on Render (1 day)
 
