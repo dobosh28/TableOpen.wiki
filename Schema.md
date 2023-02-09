@@ -35,18 +35,25 @@
 * `restaurant_id` references `restaurants`
 
 ## `restaurants`
-| column name        | data type     | details    
-| ------------------ | ------------- | --------
-| `id`               | integer       | not null, primary key
-| `name`             | string        | not null, indexed
-| `address`          | string        | not null, indexed, unique
-| `phone_number`     | integer       | not null, indexed, unique
-| `hours`            | string        | not null
-| `price_range`      | string        | not null
-| `cuisine`          | string        | not null
-| `description`      | text          | not null
-| `created_at`       | datetime      | not null
-| `updated_at`       | datetime      | not null
+| column name          | data type     | details    
+| -------------------- | ------------- | --------
+| `id`                 | integer       | not null, primary key
+| `name`               | string        | not null, indexed
+| `cross_street`       | string        | not null
+| `neighborhood`       | string        | not null
+| `hours_of_operation` | string        | not null
+| `cuisines`           | string        | not null
+| `dining_style`       | string        | not null
+| `dress_code`         | string        | not null
+| `parking_details`    | string        | not null
+| `payment_options`    | string        | not null
+| `website`            | string        | not null
+| `address`            | string        | not null, indexed, unique
+| `phone_number`       | integer       | not null, indexed, unique
+| `cost`               | string        | not null
+| `description`        | text          | not null
+| `created_at`         | datetime      | not null
+| `updated_at`         | datetime      | not null
 
 * index on `name`
 * index on `address, unique: true`
