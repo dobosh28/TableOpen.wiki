@@ -23,13 +23,13 @@
 * `GET /api/restaurants/:id` - retrieve a restaurant by ID
 
 ### `reviews`
-* `GET /api/reviews/:id` - retrieve a review by ID
+* `GET /api/reviews/ - retrieve reviews pertaining to the restaurant or user
 * `POST /api/reviews` - create a new review
 * `PATCH /api/reviews/:id` - update an existing review by ID
 * `DELETE /api/reviews/:id` - delete a review by ID
 
 ### `favorites`
-* `GET /api/favorites` - Retrieve all favorites
+* `GET /api/users/:user_id/favorites` - Retrieve all favorites for a particular user
 * `GET /api/favorites/:id` - Retrieve a favorite by ID
 * `POST /api/favorites` - Create a new favorite
 * `DELETE /favorites/:id` - Delete a favorite by ID
