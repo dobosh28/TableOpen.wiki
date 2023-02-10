@@ -21,8 +21,6 @@
 ### `restaurants`
 * `GET /api/restaurants` - retrieve all restaurants
 * `GET /api/restaurants/:id` - retrieve a restaurant by ID
-* `POST /api/restaurants` - create a new restaurant
-* `DELETE /api/restaurants/:id` - delete a restaurant by ID
 
 ### `reviews`
 * `GET /api/reviews/:id` - retrieve a review by ID
