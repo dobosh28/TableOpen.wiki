@@ -1,15 +1,15 @@
 ## API Endpoints
 
-### `session`
-* `GET /api/session` - fetch current logged in user
-* `DELETE /api/session` - log out
-* `POST /api/session` - log in
-
 ### `users`
 * `POST /api/users` - create a new user
 * `GET /api/users/:id` - fetch a user by ID
 * `PATCH /api/users/:id` - update an existing user by ID
 * `DELETE /api/users/:id` - delete a user by ID 
+
+### `session`
+* `GET /api/session` - fetch current logged in user
+* `DELETE /api/session` - log out
+* `POST /api/session` - log in
 
 ### `reservations`
 * `GET /api/reservations` - retrieve all reservations
