@@ -29,7 +29,7 @@
 * `DELETE /api/reviews/:id` - delete a review by ID
 
 ### `favorites`
-* `GET /api/users/:user_id/favorites` - Retrieve all favorites for a particular user
+* `GET /api/favorites` - Retrieve all favorites
 * `GET /api/favorites/:id` - Retrieve a favorite by ID
 * `POST /api/favorites` - Create a new favorite
 * `DELETE /favorites/:id` - Delete a favorite by ID
