@@ -21,8 +21,9 @@
 | `id`               | integer       | not null, primary key
 | `user_id`          | integer       | not null, indexed, foreign key
 | `restaurant_id`    | integer       | not null, indexed, foreign key
-| `email`            | string        | not null
-| `phone_number`     | integer       | not null
+| `first_name`       | string        | not null
+| `last_name`        | string        | not null
+| `phone_number`     | string        | not null
 | `party_size`       | integer       | not null
 | `date`             | date          | not null
 | `time`             | time          | not null
